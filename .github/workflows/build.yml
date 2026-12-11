@@ -30,7 +30,6 @@ jobs:
         with:
           images: ghcr.io/${{ github.repository }}
           tags: |
-            type=sha
             type=ref,event=branch
 
       - name: Build and push production image
