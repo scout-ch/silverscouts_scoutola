@@ -1,0 +1,1396 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it_IT\n"
+"Language-Team: Osclass Core\n"
+"Last-Translator: Mica <sara.rasic@pbs.ch>\n"
+"PO-Revision-Date: 2025-12-11 12:37:09\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == 0) ? 1 : 2);\n"
+"X-Domain: sigma\n"
+"X-Generator: Osclass Core v8.3.0 & PHP Gettext\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-KeywordsList: __;_e\n"
+"X-Poedit-SearchPath-0: oc-includes/osclass/gui\n"
+"X-Poedit-SearchPath-1: oc-content/themes/sigma\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#: ../oc-includes/osclass/gui/404.php:27
+#: ../oc-content/themes/sigma/404.php:27
+msgid "404"
+msgstr "404"
+
+#: ../oc-includes/osclass/gui/404.php:28
+#: ../oc-content/themes/sigma/404.php:28
+msgid "OOPS! Page Not Found!"
+msgstr "OPS! Pagina non trovata!"
+
+#: ../oc-includes/osclass/gui/404.php:29
+#: ../oc-content/themes/sigma/404.php:29
+msgid "Either something get wrong or the page doesn't exist anymore."
+msgstr "O c'è qualcosa che non va oppure la pagina non esiste più."
+
+#: ../oc-includes/osclass/gui/404.php:31
+#: ../oc-content/themes/sigma/404.php:31
+msgid "Take me home"
+msgstr "Portami a casa"
+
+#: ../oc-includes/osclass/gui/alert-form.php:24
+#: ../oc-content/themes/sigma/alert-form.php:24
+msgid "You have sucessfully subscribed to the alert"
+msgstr "Ti sei registrato con successo per l'avviso"
+
+#: ../oc-includes/osclass/gui/alert-form.php:25
+#: ../oc-includes/osclass/gui/user-change_email.php:74
+#: ../oc-content/themes/sigma/alert-form.php:25
+#: ../oc-content/themes/sigma/user-change_email.php:74
+msgid "Invalid email address"
+msgstr "Indirizzo e-mail non valido"
+
+#: ../oc-includes/osclass/gui/alert-form.php:26
+#: ../oc-content/themes/sigma/alert-form.php:26
+msgid "There was a problem with the alert"
+msgstr "C'è stato un problema con questo Alert"
+
+#: ../oc-includes/osclass/gui/alert-form.php:58
+#: ../oc-content/themes/sigma/alert-form.php:58
+msgid "Already subscribed to this search"
+msgstr "Già iscritto a questa ricerca"
+
+#: ../oc-includes/osclass/gui/alert-form.php:62
+#: ../oc-content/themes/sigma/alert-form.php:62
+msgid "Subscribe to this search"
+msgstr "Iscriviti a questa ricerca"
+
+#: ../oc-includes/osclass/gui/alert-form.php:77
+#: ../oc-content/themes/sigma/alert-form.php:77
+msgid "Subscribe now"
+msgstr "Ricevi gli aggiornamenti"
+
+#: ../oc-includes/osclass/gui/contact.php:28
+#: ../oc-content/themes/sigma/contact.php:28
+msgid "Contact us"
+msgstr "Contattaci"
+
+#: ../oc-includes/osclass/gui/contact.php:37
+#: ../oc-includes/osclass/gui/item-send-friend.php:42
+#: ../oc-includes/osclass/gui/item-sidebar.php:105
+#: ../oc-includes/osclass/gui/item.php:266
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:30
+#: ../oc-content/themes/sigma/contact.php:37
+#: ../oc-content/themes/sigma/item-send-friend.php:42
+#: ../oc-content/themes/sigma/item-sidebar.php:105
+#: ../oc-content/themes/sigma/item.php:266
+#: ../oc-content/themes/sigma/user-public-sidebar.php:30
+msgid "Your name"
+msgstr "Il tuo nome"
+
+#: ../oc-includes/osclass/gui/contact.php:38
+#: ../oc-includes/osclass/gui/contact.php:51
+#: ../oc-includes/osclass/gui/item-sidebar.php:113
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:38
+#: ../oc-content/themes/sigma/contact.php:38
+#: ../oc-content/themes/sigma/contact.php:51
+#: ../oc-content/themes/sigma/item-sidebar.php:113
+#: ../oc-content/themes/sigma/user-public-sidebar.php:38
+msgid "optional"
+msgstr "opzionale"
+
+#: ../oc-includes/osclass/gui/contact.php:44
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:34
+#: ../oc-content/themes/sigma/contact.php:44
+#: ../oc-content/themes/sigma/user-public-sidebar.php:34
+msgid "Your email address"
+msgstr "Il tuo indirizzo e-mail"
+
+#: ../oc-includes/osclass/gui/contact.php:50
+#: ../oc-content/themes/sigma/contact.php:50
+msgid "Subject"
+msgstr "Titolo"
+
+#: ../oc-includes/osclass/gui/contact.php:57
+#: ../oc-includes/osclass/gui/item-send-friend.php:76
+#: ../oc-includes/osclass/gui/item-sidebar.php:118
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:43
+#: ../oc-content/themes/sigma/contact.php:57
+#: ../oc-content/themes/sigma/item-send-friend.php:76
+#: ../oc-content/themes/sigma/item-sidebar.php:118
+#: ../oc-content/themes/sigma/user-public-sidebar.php:43
+msgid "Message"
+msgstr "Messaggio"
+
+#: ../oc-includes/osclass/gui/contact.php:65
+#: ../oc-includes/osclass/gui/item-send-friend.php:85
+#: ../oc-includes/osclass/gui/item-sidebar.php:133
+#: ../oc-includes/osclass/gui/item.php:320
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:66
+#: ../oc-content/themes/sigma/contact.php:65
+#: ../oc-content/themes/sigma/item-send-friend.php:85
+#: ../oc-content/themes/sigma/item-sidebar.php:133
+#: ../oc-content/themes/sigma/item.php:320
+#: ../oc-content/themes/sigma/user-public-sidebar.php:66
+msgid "Send"
+msgstr "Invia"
+
+#: ../oc-includes/osclass/gui/footer.php:29
+#: ../oc-includes/osclass/gui/functions.php:434
+#: ../oc-includes/osclass/gui/header.php:44
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:23
+#: ../oc-content/themes/sigma/footer.php:29
+#: ../oc-content/themes/sigma/functions.php:439
+#: ../oc-content/themes/sigma/header.php:44
+#: ../oc-content/themes/sigma/user-public-sidebar.php:23
+msgid "Contact"
+msgstr "Contatti"
+
+#: ../oc-includes/osclass/gui/footer.php:41
+#: ../oc-content/themes/sigma/footer.php:48
+#, php-format
+msgid "Powered by <a title=\"Osclass classifieds script\" href=\"%s\">best classifieds scripts</a> osclass"
+msgstr "Powered by Silver Scouts e Movimento Scout Svizzero"
+
+#: ../oc-includes/osclass/gui/functions.php:29
+#: ../oc-content/themes/sigma/functions.php:29
+msgid "Latest Listings"
+msgstr "Ultimi annunci"
+
+#: ../oc-includes/osclass/gui/functions.php:45
+#: ../oc-content/themes/sigma/functions.php:45
+msgid "ie. PHP Programmer"
+msgstr "Per es. Corde"
+
+#: ../oc-includes/osclass/gui/functions.php:415
+#: ../oc-includes/osclass/gui/item-post.php:47
+#: ../oc-content/themes/sigma/functions.php:420
+#: ../oc-content/themes/sigma/item-post.php:47
+msgid "Publish a listing"
+msgstr "Pubblica una voce"
+
+#: ../oc-includes/osclass/gui/functions.php:416
+#: ../oc-content/themes/sigma/functions.php:421
+msgid "Edit your listing"
+msgstr "Elabora una voce"
+
+#: ../oc-includes/osclass/gui/functions.php:417
+#: ../oc-includes/osclass/gui/item-send-friend.php:29
+#: ../oc-content/themes/sigma/functions.php:422
+#: ../oc-content/themes/sigma/item-send-friend.php:29
+msgid "Send to a friend"
+msgstr "Invia ad un amico"
+
+#: ../oc-includes/osclass/gui/functions.php:418
+#: ../oc-includes/osclass/gui/item-sidebar.php:48
+#: ../oc-content/themes/sigma/functions.php:423
+#: ../oc-content/themes/sigma/item-sidebar.php:48
+msgid "Contact publisher"
+msgstr "Contatta la persona"
+
+#: ../oc-includes/osclass/gui/functions.php:419
+#: ../oc-content/themes/sigma/functions.php:424
+msgid "Search results"
+msgstr "Risultati della ricerca"
+
+#: ../oc-includes/osclass/gui/functions.php:420
+#: ../oc-content/themes/sigma/functions.php:425
+#, php-format
+msgid "Search results: %s"
+msgstr "Risultati della ricerca: %s"
+
+#: ../oc-includes/osclass/gui/functions.php:421
+#: ../oc-content/themes/sigma/functions.php:426
+msgid "Dashboard"
+msgstr "Pannello di controllo"
+
+#: ../oc-includes/osclass/gui/functions.php:422
+#: ../oc-content/themes/sigma/functions.php:427
+#, php-format
+msgid "%s's profile"
+msgstr "Profilo di %s"
+
+#: ../oc-includes/osclass/gui/functions.php:423
+#: ../oc-includes/osclass/gui/functions.php:472
+#: ../oc-content/themes/sigma/functions.php:428
+#: ../oc-content/themes/sigma/functions.php:477
+msgid "Account"
+msgstr "Account"
+
+#: ../oc-includes/osclass/gui/functions.php:424
+#: ../oc-includes/osclass/gui/functions.php:462
+#: ../oc-includes/osclass/gui/search.php:135
+#: ../oc-includes/osclass/gui/user-alerts.php:48
+#: ../oc-content/themes/sigma/functions.php:429
+#: ../oc-content/themes/sigma/functions.php:467
+#: ../oc-content/themes/sigma/search.php:135
+#: ../oc-content/themes/sigma/user-alerts.php:48
+msgid "Listings"
+msgstr "Mostrare"
+
+#: ../oc-includes/osclass/gui/functions.php:425
+#: ../oc-includes/osclass/gui/functions.php:467
+#: ../oc-includes/osclass/gui/user-alerts.php:29
+#: ../oc-includes/osclass/gui/user-alerts.php:34
+#: ../oc-content/themes/sigma/functions.php:430
+#: ../oc-content/themes/sigma/functions.php:472
+#: ../oc-content/themes/sigma/user-alerts.php:29
+#: ../oc-content/themes/sigma/user-alerts.php:34
+msgid "Alerts"
+msgstr "Avvisi"
+
+#: ../oc-includes/osclass/gui/functions.php:426
+#: ../oc-includes/osclass/gui/user-profile.php:36
+#: ../oc-includes/osclass/gui/user-profile.php:42
+#: ../oc-content/themes/sigma/functions.php:431
+#: ../oc-content/themes/sigma/user-profile.php:36
+#: ../oc-content/themes/sigma/user-profile.php:42
+msgid "Update account"
+msgstr "Aggiorna l'account"
+
+#: ../oc-includes/osclass/gui/functions.php:427
+#: ../oc-includes/osclass/gui/functions.php:477
+#: ../oc-content/themes/sigma/functions.php:432
+#: ../oc-content/themes/sigma/functions.php:482
+msgid "Change email"
+msgstr "Modifica email"
+
+#: ../oc-includes/osclass/gui/functions.php:428
+#: ../oc-includes/osclass/gui/functions.php:482
+#: ../oc-includes/osclass/gui/user-change_username.php:31
+#: ../oc-includes/osclass/gui/user-change_username.php:36
+#: ../oc-content/themes/sigma/functions.php:433
+#: ../oc-content/themes/sigma/functions.php:487
+#: ../oc-content/themes/sigma/user-change_username.php:31
+#: ../oc-content/themes/sigma/user-change_username.php:36
+msgid "Change username"
+msgstr "Modifica username"
+
+#: ../oc-includes/osclass/gui/functions.php:429
+#: ../oc-includes/osclass/gui/functions.php:432
+#: ../oc-includes/osclass/gui/functions.php:487
+#: ../oc-includes/osclass/gui/user-change_password.php:29
+#: ../oc-includes/osclass/gui/user-change_password.php:34
+#: ../oc-includes/osclass/gui/user-forgot_password.php:49
+#: ../oc-content/themes/sigma/functions.php:434
+#: ../oc-content/themes/sigma/functions.php:437
+#: ../oc-content/themes/sigma/functions.php:492
+#: ../oc-content/themes/sigma/user-change_password.php:29
+#: ../oc-content/themes/sigma/user-change_password.php:34
+#: ../oc-content/themes/sigma/user-forgot_password.php:49
+msgid "Change password"
+msgstr "Modifica password"
+
+#: ../oc-includes/osclass/gui/functions.php:430
+#: ../oc-includes/osclass/gui/header.php:51
+#: ../oc-includes/osclass/gui/item-sidebar.php:95
+#: ../oc-content/themes/sigma/functions.php:435
+#: ../oc-content/themes/sigma/header.php:51
+#: ../oc-content/themes/sigma/item-sidebar.php:95
+msgid "Login"
+msgstr "Login"
+
+#: ../oc-includes/osclass/gui/functions.php:431
+#: ../oc-content/themes/sigma/functions.php:436
+msgid "Recover password"
+msgstr "Recupera password"
+
+#: ../oc-includes/osclass/gui/functions.php:433
+#: ../oc-content/themes/sigma/functions.php:438
+msgid "Create a new account"
+msgstr "Crea un nuovo account"
+
+#: ../oc-includes/osclass/gui/functions.php:457
+#: ../oc-content/themes/sigma/functions.php:462
+msgid "Public Profile"
+msgstr "Profilo Pubblico"
+
+#: ../oc-includes/osclass/gui/functions.php:492
+#: ../oc-includes/osclass/gui/user-sidebar.php:28
+#: ../oc-content/themes/sigma/functions.php:497
+#: ../oc-content/themes/sigma/user-sidebar.php:28
+msgid "Delete account"
+msgstr "Cancella l'account"
+
+#: ../oc-includes/osclass/gui/functions.php:559
+#: ../oc-content/themes/sigma/functions.php:564
+msgid "Theme settings updated correctly"
+msgstr "Impostazioni del tema aggiornati correcttamente"
+
+#: ../oc-includes/osclass/gui/functions.php:574
+#: ../oc-content/themes/sigma/functions.php:579
+msgid "The logo image has been uploaded correctly"
+msgstr "L'immagine del logo è stata caricata correttamente"
+
+#: ../oc-includes/osclass/gui/functions.php:576
+#: ../oc-content/themes/sigma/functions.php:581
+msgid "An error has occurred, please try again"
+msgstr "Si è verificato un errore, Si è verificato un errore, riprova"
+
+#: ../oc-includes/osclass/gui/functions.php:587
+#: ../oc-content/themes/sigma/functions.php:592
+msgid "The logo image has been removed"
+msgstr "L'immagine è stata rimossa"
+
+#: ../oc-includes/osclass/gui/functions.php:589
+#: ../oc-content/themes/sigma/functions.php:594
+msgid "Image not found"
+msgstr "Immagine non trovata"
+
+#: ../oc-includes/osclass/gui/functions.php:613
+#: ../oc-includes/osclass/gui/admin/header.php:27
+#: ../oc-content/themes/sigma/functions.php:618
+#: ../oc-content/themes/sigma/admin/header.php:27
+msgid "Header logo"
+msgstr "Logo dell'Header"
+
+#: ../oc-includes/osclass/gui/functions.php:614
+#: ../oc-includes/osclass/gui/admin/settings.php:44
+#: ../oc-content/themes/sigma/functions.php:619
+#: ../oc-content/themes/sigma/admin/settings.php:44
+msgid "Theme settings"
+msgstr "Impostazioni"
+
+#: ../oc-includes/osclass/gui/functions.php:676
+#: ../oc-includes/osclass/gui/functions.php:698
+#: ../oc-includes/osclass/gui/main.php:30
+#: ../oc-content/themes/sigma/functions.php:681
+#: ../oc-content/themes/sigma/functions.php:703
+#: ../oc-content/themes/sigma/main.php:30
+msgid "All categories"
+msgstr "Tutte le categorie"
+
+#: ../oc-includes/osclass/gui/head.php:22
+#: ../oc-includes/osclass/gui/item.php:187
+#: ../oc-includes/osclass/gui/item.php:235
+#: ../oc-includes/osclass/gui/loop-single.php:70
+#: ../oc-content/themes/sigma/head.php:22
+#: ../oc-content/themes/sigma/item.php:187
+#: ../oc-content/themes/sigma/item.php:235
+#: ../oc-content/themes/sigma/loop-single.php:70
+msgid "Delete"
+msgstr "Elimina"
+
+#: ../oc-includes/osclass/gui/head.php:23
+#: ../oc-content/themes/sigma/head.php:23
+msgid "Cancel"
+msgstr "Annulla"
+
+#: ../oc-includes/osclass/gui/head.php:72
+#: ../oc-content/themes/sigma/head.php:72
+msgid "Previous image"
+msgstr "Immagine precedente"
+
+#: ../oc-includes/osclass/gui/head.php:73
+#: ../oc-content/themes/sigma/head.php:73
+msgid "Next image"
+msgstr "Immagine successiva"
+
+#: ../oc-includes/osclass/gui/head.php:74
+#: ../oc-content/themes/sigma/head.php:74
+msgid "Close"
+msgstr "Cchiuso"
+
+#: ../oc-includes/osclass/gui/header.php:42
+#: ../oc-content/themes/sigma/header.php:42
+msgid "Home"
+msgstr "Home"
+
+#: ../oc-includes/osclass/gui/header.php:43
+#: ../oc-includes/osclass/gui/header.php:60
+#: ../oc-content/themes/sigma/header.php:43
+#: ../oc-content/themes/sigma/header.php:60
+msgid "Publish Ad"
+msgstr "Pubblica annuncio"
+
+#: ../oc-includes/osclass/gui/header.php:48
+#: ../oc-content/themes/sigma/header.php:48
+msgid "My account"
+msgstr "Mio account"
+
+#: ../oc-includes/osclass/gui/header.php:49
+#: ../oc-content/themes/sigma/header.php:49
+msgid "Logout"
+msgstr "Logout"
+
+#: ../oc-includes/osclass/gui/header.php:54
+#: ../oc-content/themes/sigma/header.php:54
+msgid "Register"
+msgstr "Registrati"
+
+#: ../oc-includes/osclass/gui/header.php:82
+#: ../oc-content/themes/sigma/header.php:82
+msgid "What are you looking for today?"
+msgstr "Scoutola — la bacheca digitale che collega le generazioni"
+
+#: ../oc-includes/osclass/gui/header.php:87
+#: ../oc-content/themes/sigma/header.php:87
+msgid "Keyword"
+msgstr "Parola chiave"
+
+#: ../oc-includes/osclass/gui/header.php:92
+#: ../oc-includes/osclass/gui/item-post.php:60
+#: ../oc-content/themes/sigma/header.php:92
+#: ../oc-content/themes/sigma/item-post.php:60
+msgid "Category"
+msgstr "Categoria"
+
+#: ../oc-includes/osclass/gui/header.php:93
+#: ../oc-includes/osclass/gui/item-post.php:62
+#: ../oc-content/themes/sigma/header.php:93
+#: ../oc-content/themes/sigma/item-post.php:62
+msgid "Select a category"
+msgstr "Scegli una categoria"
+
+#: ../oc-includes/osclass/gui/header.php:98
+#: ../oc-content/themes/sigma/header.php:98
+msgid "Search"
+msgstr "Cerca"
+
+#: ../oc-includes/osclass/gui/item-post.php:58
+#: ../oc-content/themes/sigma/item-post.php:58
+msgid "General Information"
+msgstr "Informazioni Generali"
+
+#: ../oc-includes/osclass/gui/item-post.php:66
+#: ../oc-includes/osclass/gui/item.php:304
+#: ../oc-content/themes/sigma/item-post.php:66
+#: ../oc-content/themes/sigma/item.php:304
+msgid "Title"
+msgstr "Titolo"
+
+#: ../oc-includes/osclass/gui/item-post.php:72
+#: ../oc-includes/osclass/gui/user-profile.php:137
+#: ../oc-content/themes/sigma/item-post.php:72
+#: ../oc-content/themes/sigma/user-profile.php:137
+msgid "Description"
+msgstr "Descrizione"
+
+#: ../oc-includes/osclass/gui/item-post.php:79
+#: ../oc-includes/osclass/gui/search-sidebar.php:62
+#: ../oc-content/themes/sigma/item-post.php:79
+#: ../oc-content/themes/sigma/search-sidebar.php:62
+msgid "Price"
+msgstr "Prezzo"
+
+#: ../oc-includes/osclass/gui/item-post.php:93
+#: ../oc-content/themes/sigma/item-post.php:93
+msgid "Listing Location"
+msgstr "Luogo dell'annuncio"
+
+#: ../oc-includes/osclass/gui/item-post.php:96
+#: ../oc-includes/osclass/gui/user-profile.php:95
+#: ../oc-content/themes/sigma/item-post.php:96
+#: ../oc-content/themes/sigma/user-profile.php:95
+msgid "Country"
+msgstr "Paese"
+
+#: ../oc-includes/osclass/gui/item-post.php:102
+#: ../oc-includes/osclass/gui/item-post.php:128
+#: ../oc-includes/osclass/gui/user-profile.php:101
+#: ../oc-content/themes/sigma/item-post.php:102
+#: ../oc-content/themes/sigma/item-post.php:128
+#: ../oc-content/themes/sigma/user-profile.php:101
+msgid "Region"
+msgstr "Cantone"
+
+#: ../oc-includes/osclass/gui/item-post.php:150
+#: ../oc-includes/osclass/gui/search-sidebar.php:44
+#: ../oc-includes/osclass/gui/user-profile.php:107
+#: ../oc-content/themes/sigma/item-post.php:150
+#: ../oc-content/themes/sigma/search-sidebar.php:44
+#: ../oc-content/themes/sigma/user-profile.php:107
+msgid "City"
+msgstr "Luogo"
+
+#: ../oc-includes/osclass/gui/item-post.php:166
+#: ../oc-content/themes/sigma/item-post.php:166
+msgid "City Area"
+msgstr "NAP"
+
+#: ../oc-includes/osclass/gui/item-post.php:172
+#: ../oc-includes/osclass/gui/user-profile.php:125
+#: ../oc-content/themes/sigma/item-post.php:172
+#: ../oc-content/themes/sigma/user-profile.php:125
+msgid "Address"
+msgstr "Indirizzo"
+
+#: ../oc-includes/osclass/gui/item-post.php:181
+#: ../oc-content/themes/sigma/item-post.php:181
+msgid "Seller's information"
+msgstr "Ulteriori informazioni"
+
+#: ../oc-includes/osclass/gui/item-post.php:185
+#: ../oc-includes/osclass/gui/item-sidebar.php:57
+#: ../oc-includes/osclass/gui/item-sidebar.php:59
+#: ../oc-includes/osclass/gui/user-profile.php:70
+#: ../oc-includes/osclass/gui/user-register.php:36
+#: ../oc-content/themes/sigma/item-post.php:185
+#: ../oc-content/themes/sigma/item-sidebar.php:57
+#: ../oc-content/themes/sigma/item-sidebar.php:59
+#: ../oc-content/themes/sigma/user-profile.php:70
+#: ../oc-content/themes/sigma/user-register.php:39
+msgid "Name"
+msgstr "Nome"
+
+#: ../oc-includes/osclass/gui/item-post.php:192
+#: ../oc-includes/osclass/gui/item-sidebar.php:63
+#: ../oc-includes/osclass/gui/user-login.php:35
+#: ../oc-includes/osclass/gui/user-recover.php:34
+#: ../oc-includes/osclass/gui/user-register.php:42
+#: ../oc-content/themes/sigma/item-post.php:192
+#: ../oc-content/themes/sigma/item-sidebar.php:63
+#: ../oc-content/themes/sigma/user-login.php:37
+#: ../oc-content/themes/sigma/user-recover.php:34
+#: ../oc-content/themes/sigma/user-register.php:45
+msgid "E-mail"
+msgstr "E-mail"
+
+#: ../oc-includes/osclass/gui/item-post.php:200
+#: ../oc-content/themes/sigma/item-post.php:200
+msgid "Show e-mail on the listing page"
+msgstr "Mostra l'indirizzoe-mail sulla pagina dell'annuncio"
+
+#: ../oc-includes/osclass/gui/item-post.php:206
+#: ../oc-includes/osclass/gui/item-sidebar.php:67
+#: ../oc-content/themes/sigma/item-post.php:206
+#: ../oc-content/themes/sigma/item-sidebar.php:67
+msgid "Phone"
+msgstr "Telefono"
+
+#: ../oc-includes/osclass/gui/item-post.php:214
+#: ../oc-content/themes/sigma/item-post.php:214
+msgid "Show phone on the listing page"
+msgstr "Mostra il telefono nella pagina dell'elenco"
+
+#: ../oc-includes/osclass/gui/item-post.php:219
+#: ../oc-content/themes/sigma/item-post.php:219
+msgid "Other contact"
+msgstr "Altro contatto"
+
+#: ../oc-includes/osclass/gui/item-post.php:234
+#: ../oc-includes/osclass/gui/user-change_email.php:56
+#: ../oc-includes/osclass/gui/user-change_password.php:61
+#: ../oc-includes/osclass/gui/user-change_username.php:99
+#: ../oc-includes/osclass/gui/user-profile.php:147
+#: ../oc-content/themes/sigma/item-post.php:234
+#: ../oc-content/themes/sigma/user-change_email.php:56
+#: ../oc-content/themes/sigma/user-change_password.php:61
+#: ../oc-content/themes/sigma/user-change_username.php:99
+#: ../oc-content/themes/sigma/user-profile.php:147
+msgid "Update"
+msgstr "Aggiorna"
+
+#: ../oc-includes/osclass/gui/item-post.php:234
+#: ../oc-content/themes/sigma/item-post.php:234
+msgid "Publish"
+msgstr "Pubblicare"
+
+#: ../oc-includes/osclass/gui/item-send-friend.php:48
+#: ../oc-includes/osclass/gui/item.php:272
+#: ../oc-content/themes/sigma/item-send-friend.php:48
+#: ../oc-content/themes/sigma/item.php:272
+msgid "Your e-mail"
+msgstr "Il tuo indirizzo e-mail"
+
+#: ../oc-includes/osclass/gui/item-send-friend.php:55
+#: ../oc-content/themes/sigma/item-send-friend.php:55
+msgid "Your friend's name"
+msgstr "Il nome della/del tua/o amica/o"
+
+#: ../oc-includes/osclass/gui/item-send-friend.php:61
+#: ../oc-content/themes/sigma/item-send-friend.php:61
+msgid "Your friend's e-mail address"
+msgstr "L'indirizzo email della/del tua/o amica/o"
+
+#: ../oc-includes/osclass/gui/item-send-friend.php:68
+#: ../oc-content/themes/sigma/item-send-friend.php:68
+msgid "Subject (optional)"
+msgstr "Oggetto (facoltativo)"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:29
+#: ../oc-content/themes/sigma/item-sidebar.php:29
+msgid "Mark as..."
+msgstr "Contrassegna come..."
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:30
+#: ../oc-content/themes/sigma/item-sidebar.php:30
+msgid "Mark as spam"
+msgstr "Contrassegna come spam"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:31
+#: ../oc-content/themes/sigma/item-sidebar.php:31
+msgid "Mark as misclassified"
+msgstr "Contrassegna come mal classificato"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:32
+#: ../oc-content/themes/sigma/item-sidebar.php:32
+msgid "Mark as duplicated"
+msgstr "Contrassegna come duplicato"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:33
+#: ../oc-content/themes/sigma/item-sidebar.php:33
+msgid "Mark as expired"
+msgstr "Contrassegna come scaduto"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:34
+#: ../oc-content/themes/sigma/item-sidebar.php:34
+msgid "Mark as offensive"
+msgstr "Contrassegna come offensivo"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:57
+#: ../oc-content/themes/sigma/item-sidebar.php:57
+msgid "online"
+msgstr "online"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:71
+#: ../oc-content/themes/sigma/item-sidebar.php:71
+msgid "Other"
+msgstr "Altro"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:74
+#: ../oc-includes/osclass/gui/item.php:121
+#: ../oc-includes/osclass/gui/item.php:126
+#: ../oc-content/themes/sigma/item-sidebar.php:74
+#: ../oc-content/themes/sigma/item.php:121
+#: ../oc-content/themes/sigma/item.php:126
+msgid "Contact seller"
+msgstr "Contatta la persona"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:84
+#: ../oc-content/themes/sigma/item-sidebar.php:84
+msgid "The listing is expired. You can't contact the publisher."
+msgstr "L'offerta è scaduta. Non puoi contattare la persona."
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:88
+#: ../oc-content/themes/sigma/item-sidebar.php:88
+msgid "It's your own listing, you can't contact the publisher."
+msgstr "È la tua voce."
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:92
+#: ../oc-content/themes/sigma/item-sidebar.php:92
+msgid "You must log in or register a new account in order to contact the advertiser"
+msgstr "Devi effettuare l'accesso o registrare un nuovo account per contattare l'inserzionista"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:109
+#: ../oc-content/themes/sigma/item-sidebar.php:109
+msgid "Your e-mail address"
+msgstr "Il tuo indirizzo e-mail"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:113
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:38
+#: ../oc-content/themes/sigma/item-sidebar.php:113
+#: ../oc-content/themes/sigma/user-public-sidebar.php:38
+msgid "Phone number"
+msgstr "Telefono"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:124
+#: ../oc-content/themes/sigma/item-sidebar.php:124
+msgid "Attachment"
+msgstr "Allegato"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:144
+#: ../oc-content/themes/sigma/item-sidebar.php:144
+msgid "Useful information"
+msgstr "Alcune utili informazioni"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:146
+#: ../oc-content/themes/sigma/item-sidebar.php:146
+msgid "Avoid scams by acting locally or paying with PayPal"
+msgstr "Evitate truffe agendo a livello locale o pagando con PayPal"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:147
+#: ../oc-content/themes/sigma/item-sidebar.php:147
+msgid "Never pay with Western Union, Moneygram or other anonymous payment services"
+msgstr "Non pagare mai con Western Union, Moneygram o altri servizi di pagamento anonimi"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:148
+#: ../oc-content/themes/sigma/item-sidebar.php:148
+msgid "Don't buy or sell outside of your country. Don't accept cashier cheques from outside your country"
+msgstr "Non acquistare o vendere al di fuori del proprio paese. Non accettare assegni circolari fuori dal tuo paese"
+
+#: ../oc-includes/osclass/gui/item-sidebar.php:149
+#: ../oc-content/themes/sigma/item-sidebar.php:149
+msgid "This site is never involved in any transaction, and does not handle payments, shipping, guarantee transactions, provide escrow services, or offer \"buyer protection\" or \"seller certification\""
+msgstr "Questo sito non è coinvolto in nessuna transazione e non gestisce pagamenti, acquisti, le transazioni di garanzia, servizi di pagamento elettronici, o offerte di \"protezione dell'acquirente\" o \"certificati di vendita\""
+
+#: ../oc-includes/osclass/gui/item.php:60
+#: ../oc-content/themes/sigma/item.php:60
+#, php-format
+msgid "<strong class=\"publish\">Published date:</strong> %1$s"
+msgstr "<strong class=\"publish\">Data di pubblicazione:</strong> %1$s"
+
+#: ../oc-includes/osclass/gui/item.php:61
+#: ../oc-content/themes/sigma/item.php:61
+#, php-format
+msgid "<strong class=\"update\">Modified date:</strong> %1$s"
+msgstr "<strong class=\"update\">Data modificata:</strong> %1$s"
+
+#: ../oc-includes/osclass/gui/item.php:64
+#: ../oc-content/themes/sigma/item.php:64
+msgid "Location"
+msgstr "Luogo"
+
+#: ../oc-includes/osclass/gui/item.php:71
+#: ../oc-includes/osclass/gui/loop-single.php:56
+#: ../oc-content/themes/sigma/item.php:71
+#: ../oc-content/themes/sigma/loop-single.php:56
+msgid "Edit item"
+msgstr "Modifica l'oggetto"
+
+#: ../oc-includes/osclass/gui/item.php:84
+#: ../oc-includes/osclass/gui/item.php:89
+#: ../oc-content/themes/sigma/item.php:84
+#: ../oc-content/themes/sigma/item.php:89
+msgid "Image"
+msgstr "Immagine"
+
+#: ../oc-includes/osclass/gui/item.php:127
+#: ../oc-content/themes/sigma/item.php:127
+msgid "Share"
+msgstr "Condividi"
+
+#: ../oc-includes/osclass/gui/item.php:138
+#: ../oc-content/themes/sigma/item.php:138
+msgid "Related listings"
+msgstr "Annunci correlati"
+
+#: ../oc-includes/osclass/gui/item.php:153
+#: ../oc-content/themes/sigma/item.php:153
+msgid "Comments"
+msgstr "Commenti"
+
+#: ../oc-includes/osclass/gui/item.php:166
+#: ../oc-includes/osclass/gui/item.php:214
+#: ../oc-content/themes/sigma/item.php:166
+#: ../oc-content/themes/sigma/item.php:214
+msgid "by"
+msgstr "Creato da"
+
+#: ../oc-includes/osclass/gui/item.php:180
+#: ../oc-includes/osclass/gui/item.php:228
+#: ../oc-content/themes/sigma/item.php:180
+#: ../oc-content/themes/sigma/item.php:228
+#, php-format
+msgid "%d of 5"
+msgstr "%d di 5"
+
+#: ../oc-includes/osclass/gui/item.php:180
+#: ../oc-content/themes/sigma/item.php:180
+msgid "not rated"
+msgstr "Non valutato"
+
+#: ../oc-includes/osclass/gui/item.php:187
+#: ../oc-includes/osclass/gui/item.php:235
+#: ../oc-content/themes/sigma/item.php:187
+#: ../oc-content/themes/sigma/item.php:235
+msgid "Delete your comment"
+msgstr "Elimina il tuo commento"
+
+#: ../oc-includes/osclass/gui/item.php:199
+#: ../oc-content/themes/sigma/item.php:199
+#, php-format
+msgid "You are replying to: %s"
+msgstr "Stai rispondendo a: %s"
+
+#: ../oc-includes/osclass/gui/item.php:199
+#: ../oc-content/themes/sigma/item.php:199
+msgid "Reply"
+msgstr "Rispondere"
+
+#: ../oc-includes/osclass/gui/item.php:251
+#: ../oc-content/themes/sigma/item.php:251
+msgid "Leave your comment (spam and offensive messages will be removed)"
+msgstr "Lascia un commento (i messaggi spam e offensivi verranno rimossi)"
+
+#: ../oc-includes/osclass/gui/item.php:281
+#: ../oc-content/themes/sigma/item.php:281
+msgid "Rating"
+msgstr "Valutazione"
+
+#: ../oc-includes/osclass/gui/item.php:297
+#: ../oc-content/themes/sigma/item.php:297
+#, php-format
+msgid "Not available, you have already rated this item %d time(s)"
+msgstr "Non disponibile, hai già valutato questo articolo %d volta(e)"
+
+#: ../oc-includes/osclass/gui/item.php:310
+#: ../oc-content/themes/sigma/item.php:310
+msgid "Click to post as standard comment and not reply"
+msgstr "Fai clic per pubblicare come commento standard e non rispondere"
+
+#: ../oc-includes/osclass/gui/item.php:313
+#: ../oc-content/themes/sigma/item.php:313
+msgid "Comment"
+msgstr "Commento"
+
+#: ../oc-includes/osclass/gui/item.php:336
+#: ../oc-content/themes/sigma/item.php:336
+msgid "of"
+msgstr "di"
+
+#: ../oc-includes/osclass/gui/loop-single.php:59
+#: ../oc-content/themes/sigma/loop-single.php:59
+msgid "Renew"
+msgstr "Rinnovare"
+
+#: ../oc-includes/osclass/gui/loop-single.php:63
+#: ../oc-content/themes/sigma/loop-single.php:63
+msgid "Activate"
+msgstr "Attiva"
+
+#: ../oc-includes/osclass/gui/loop-single.php:67
+#: ../oc-content/themes/sigma/loop-single.php:67
+msgid "Deactivate"
+msgstr "Disattivare"
+
+#: ../oc-includes/osclass/gui/loop-single.php:70
+#: ../oc-content/themes/sigma/loop-single.php:70
+msgid "This action can not be undone. Are you sure you want to continue?"
+msgstr "Questa azione non può essere annullata. È sicuro di voler continuare?"
+
+#: ../oc-includes/osclass/gui/main.php:54
+#: ../oc-content/themes/sigma/main.php:54
+msgid "All locations"
+msgstr "Tutte le località"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:38
+#: ../oc-content/themes/sigma/search-sidebar.php:38
+msgid "Your search"
+msgstr "La tua ricerca"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:52
+#: ../oc-content/themes/sigma/search-sidebar.php:52
+msgid "Show only"
+msgstr "Mostra solo"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:55
+#: ../oc-content/themes/sigma/search-sidebar.php:55
+msgid "listings with pictures"
+msgstr "Annunci con foto"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:65
+#: ../oc-content/themes/sigma/search-sidebar.php:65
+msgid "Min"
+msgstr "Min"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:70
+#: ../oc-content/themes/sigma/search-sidebar.php:70
+msgid "Max"
+msgstr "Max"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:91
+#: ../oc-content/themes/sigma/search-sidebar.php:91
+msgid "Apply"
+msgstr "Cerca"
+
+#: ../oc-includes/osclass/gui/search-sidebar.php:99
+#: ../oc-content/themes/sigma/search-sidebar.php:99
+msgid "Refine category"
+msgstr "Restringi la ricerca per categoria"
+
+#: ../oc-includes/osclass/gui/search.php:55
+#: ../oc-content/themes/sigma/search.php:55
+msgid "Selected"
+msgstr "Selezionati"
+
+#: ../oc-includes/osclass/gui/search.php:56
+#: ../oc-content/themes/sigma/search.php:56
+msgid "Nothing selected, input was"
+msgstr "Nulla selezionata, input era"
+
+#: ../oc-includes/osclass/gui/search.php:75
+#: ../oc-content/themes/sigma/search.php:75
+#, php-format
+msgid "There are no results matching \"%s\""
+msgstr "Non ci sono risultati corrispondenti a \"%s\""
+
+#: ../oc-includes/osclass/gui/search.php:79
+#, php-format
+msgid "%1$d - %2$d of %3$d listings"
+msgstr "%1$d - %2$d di %3$d annunci"
+
+#: ../oc-includes/osclass/gui/search.php:82
+#: ../oc-content/themes/sigma/search.php:82
+msgid "Show filters"
+msgstr "Mostra filtri"
+
+#: ../oc-includes/osclass/gui/search.php:86
+#: ../oc-content/themes/sigma/search.php:86
+msgid "Sort by"
+msgstr "Ordina per"
+
+#: ../oc-includes/osclass/gui/search.php:127
+#: ../oc-content/themes/sigma/search.php:127
+msgid "Premium listings"
+msgstr "Annunci Premium"
+
+#: ../oc-includes/osclass/gui/search.php:148
+#: ../oc-content/themes/sigma/search.php:148
+msgid "Other searches that may interest you"
+msgstr "Altre ricerche che potrebbero interessarti"
+
+#: ../oc-includes/osclass/gui/user-alerts.php:36
+#: ../oc-content/themes/sigma/user-alerts.php:36
+msgid "You do not have any alerts yet"
+msgstr "Non hai ancora alcun avviso"
+
+#: ../oc-includes/osclass/gui/user-alerts.php:43
+#: ../oc-content/themes/sigma/user-alerts.php:43
+msgid "Alert"
+msgstr "Avviso"
+
+#: ../oc-includes/osclass/gui/user-alerts.php:43
+#: ../oc-content/themes/sigma/user-alerts.php:43
+msgid "This action can't be undone. Are you sure you want to continue?"
+msgstr "Questa azione non può essere annullata. È sicuro di voler continuare?"
+
+#: ../oc-includes/osclass/gui/user-alerts.php:43
+#: ../oc-content/themes/sigma/user-alerts.php:43
+msgid "Delete this alert"
+msgstr "Cancella questo avviso"
+
+#: ../oc-includes/osclass/gui/user-change_email.php:30
+#: ../oc-includes/osclass/gui/user-change_email.php:35
+#: ../oc-content/themes/sigma/user-change_email.php:30
+#: ../oc-content/themes/sigma/user-change_email.php:35
+msgid "Change e-mail"
+msgstr "Cambia indirizzo email"
+
+#: ../oc-includes/osclass/gui/user-change_email.php:43
+#: ../oc-content/themes/sigma/user-change_email.php:43
+msgid "Current e-mail"
+msgstr "Indirizzo email attuale"
+
+#: ../oc-includes/osclass/gui/user-change_email.php:49
+#: ../oc-content/themes/sigma/user-change_email.php:49
+msgid "New e-mail"
+msgstr "Nuovo indirizzo email"
+
+#: ../oc-includes/osclass/gui/user-change_email.php:73
+#: ../oc-content/themes/sigma/user-change_email.php:73
+msgid "Email: this field is required"
+msgstr "E-mail: questo campo è obbligatorio"
+
+#: ../oc-includes/osclass/gui/user-change_password.php:42
+#: ../oc-content/themes/sigma/user-change_password.php:42
+msgid "Current password"
+msgstr "Password attuale"
+
+#: ../oc-includes/osclass/gui/user-change_password.php:48
+#: ../oc-includes/osclass/gui/user-forgot_password.php:36
+#: ../oc-content/themes/sigma/user-change_password.php:48
+#: ../oc-content/themes/sigma/user-forgot_password.php:36
+msgid "New password"
+msgstr "Nuova password"
+
+#: ../oc-includes/osclass/gui/user-change_password.php:54
+#: ../oc-includes/osclass/gui/user-forgot_password.php:42
+#: ../oc-content/themes/sigma/user-change_password.php:54
+#: ../oc-content/themes/sigma/user-forgot_password.php:42
+msgid "Repeat new password"
+msgstr "Ripeti nuova password"
+
+#: ../oc-includes/osclass/gui/user-change_username.php:47
+#: ../oc-content/themes/sigma/user-change_username.php:47
+msgid "Username: this field is required"
+msgstr "Nome Utente: questo campo è obbligatorio"
+
+#: ../oc-includes/osclass/gui/user-change_username.php:72
+#: ../oc-content/themes/sigma/user-change_username.php:72
+msgid "The username is available"
+msgstr "Il nome utente è disponibile"
+
+#: ../oc-includes/osclass/gui/user-change_username.php:74
+#: ../oc-content/themes/sigma/user-change_username.php:74
+msgid "The username is NOT available"
+msgstr "Il nome utente NON è disponibile"
+
+#: ../oc-includes/osclass/gui/user-change_username.php:91
+#: ../oc-content/themes/sigma/user-change_username.php:91
+msgid "Username"
+msgstr "Nome Utente"
+
+#: ../oc-includes/osclass/gui/user-forgot_password.php:27
+#: ../oc-includes/osclass/gui/user-recover.php:27
+#: ../oc-content/themes/sigma/user-forgot_password.php:27
+#: ../oc-content/themes/sigma/user-recover.php:27
+msgid "Recover your password"
+msgstr "Recupera la tua password"
+
+#: ../oc-includes/osclass/gui/user-items.php:40
+#: ../oc-content/themes/sigma/user-items.php:40
+msgid "My listings"
+msgstr "I miei annunci"
+
+#: ../oc-includes/osclass/gui/user-items.php:42
+#: ../oc-content/themes/sigma/user-items.php:42
+msgid "No listings have been added yet"
+msgstr "Non sono stati ancora aggiunti annunci"
+
+#: ../oc-includes/osclass/gui/user-login.php:27
+#: ../oc-content/themes/sigma/user-login.php:27
+msgid "Access to your account"
+msgstr "Accedi al tuo account"
+
+#: ../oc-includes/osclass/gui/user-login.php:41
+#: ../oc-includes/osclass/gui/user-register.php:48
+#: ../oc-content/themes/sigma/user-login.php:43
+#: ../oc-content/themes/sigma/user-register.php:51
+msgid "Password"
+msgstr "Password"
+
+#: ../oc-includes/osclass/gui/user-login.php:49
+#: ../oc-content/themes/sigma/user-login.php:51
+msgid "Remember me"
+msgstr "Ricordami"
+
+#: ../oc-includes/osclass/gui/user-login.php:59
+#: ../oc-content/themes/sigma/user-login.php:61
+msgid "Log in"
+msgstr "Login"
+
+#: ../oc-includes/osclass/gui/user-login.php:64
+#: ../oc-content/themes/sigma/user-login.php:66
+msgid "Register for a free account"
+msgstr "Crea un account gratuito"
+
+#: ../oc-includes/osclass/gui/user-login.php:65
+#: ../oc-content/themes/sigma/user-login.php:67
+msgid "Forgot password?"
+msgstr "Password dimenticata?"
+
+#: ../oc-includes/osclass/gui/user-profile.php:53
+#: ../oc-content/themes/sigma/user-profile.php:53
+msgid "Picture"
+msgstr "Immagine"
+
+#: ../oc-includes/osclass/gui/user-profile.php:76
+#: ../oc-content/themes/sigma/user-profile.php:76
+msgid "User type"
+msgstr "Tipologia di utente"
+
+#: ../oc-includes/osclass/gui/user-profile.php:83
+#: ../oc-content/themes/sigma/user-profile.php:83
+msgid "Mobile phone"
+msgstr "Mobile phone"
+
+#: ../oc-includes/osclass/gui/user-profile.php:89
+#: ../oc-content/themes/sigma/user-profile.php:89
+msgid "Land phone"
+msgstr "Telefono fisso"
+
+#: ../oc-includes/osclass/gui/user-profile.php:113
+#: ../oc-content/themes/sigma/user-profile.php:113
+msgid "City area"
+msgstr "Area urbana"
+
+#: ../oc-includes/osclass/gui/user-profile.php:119
+#: ../oc-content/themes/sigma/user-profile.php:119
+msgid "ZIP"
+msgstr "NAP"
+
+#: ../oc-includes/osclass/gui/user-profile.php:131
+#: ../oc-content/themes/sigma/user-profile.php:131
+msgid "Website"
+msgstr "sito web"
+
+#: ../oc-includes/osclass/gui/user-public-profile.php:74
+#: ../oc-content/themes/sigma/user-public-profile.php:74
+#, php-format
+msgid "<strong>Address:</strong> %1$s"
+msgstr "<strong>Indirizzo:</strong> %1$s"
+
+#: ../oc-includes/osclass/gui/user-public-profile.php:77
+#: ../oc-content/themes/sigma/user-public-profile.php:77
+#, php-format
+msgid "<strong>Location:</strong> %1$s"
+msgstr "<strong>Città:</strong> %1$s"
+
+#: ../oc-includes/osclass/gui/user-public-profile.php:82
+#: ../oc-content/themes/sigma/user-public-profile.php:82
+msgid "User description"
+msgstr "Descrizione"
+
+#: ../oc-includes/osclass/gui/user-public-profile.php:87
+#: ../oc-content/themes/sigma/user-public-profile.php:87
+msgid "Latest listings"
+msgstr "Ultimi annunci"
+
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:60
+#: ../oc-content/themes/sigma/user-public-sidebar.php:60
+msgid "Enter the words above"
+msgstr "Inserisci le parole qui sopra"
+
+#: ../oc-includes/osclass/gui/user-public-sidebar.php:62
+#: ../oc-content/themes/sigma/user-public-sidebar.php:62
+msgid "Help"
+msgstr "Aiuto"
+
+#: ../oc-includes/osclass/gui/user-recover.php:42
+#: ../oc-content/themes/sigma/user-recover.php:42
+msgid "Send me a new password"
+msgstr "Invia nuova password"
+
+#: ../oc-includes/osclass/gui/user-register.php:28
+#: ../oc-content/themes/sigma/user-register.php:28
+msgid "Register an account for free"
+msgstr "Registra un nuovo account gratuitamente"
+
+#: ../oc-includes/osclass/gui/user-register.php:54
+#: ../oc-content/themes/sigma/user-register.php:57
+msgid "Repeat password"
+msgstr "Ripeti password"
+
+#: ../oc-includes/osclass/gui/user-register.php:58
+#: ../oc-content/themes/sigma/user-register.php:61
+msgid "Passwords don't match"
+msgstr "Le password inserite sono diverse"
+
+#: ../oc-includes/osclass/gui/user-register.php:69
+#: ../oc-content/themes/sigma/user-register.php:72
+msgid "Create account"
+msgstr "Crea account"
+
+#: ../oc-includes/osclass/gui/user-sidebar.php:20
+#: ../oc-content/themes/sigma/user-sidebar.php:20
+msgid "Display menu"
+msgstr "Menu di visualizzazione"
+
+#: ../oc-includes/osclass/gui/user-sidebar.php:28
+#: ../oc-content/themes/sigma/user-sidebar.php:28
+msgid "Are you sure you want to delete your account?"
+msgstr "Sei sicuro di voler eliminare il tuo account?"
+
+#: ../oc-includes/osclass/gui/admin/header.php:33
+#: ../oc-content/themes/sigma/admin/header.php:33
+msgid "Preview"
+msgstr "Anteprima"
+
+#: ../oc-includes/osclass/gui/admin/header.php:40
+#: ../oc-content/themes/sigma/admin/header.php:40
+msgid "Remove logo"
+msgstr "Rimuovi logo"
+
+#: ../oc-includes/osclass/gui/admin/header.php:47
+#: ../oc-content/themes/sigma/admin/header.php:47
+msgid "No logo has been uploaded yet"
+msgstr "Nessun logo è stato ancora caricato"
+
+#: ../oc-includes/osclass/gui/admin/header.php:50
+#: ../oc-content/themes/sigma/admin/header.php:50
+msgid "Upload logo"
+msgstr "Carica logo"
+
+#: ../oc-includes/osclass/gui/admin/header.php:51
+#: ../oc-content/themes/sigma/admin/header.php:51
+msgid "The preferred size of the logo is 600x100."
+msgstr "Le dimensioni del logo suggerite sono 600x100."
+
+#: ../oc-includes/osclass/gui/admin/header.php:53
+#: ../oc-content/themes/sigma/admin/header.php:53
+msgid "<strong>Note:</strong> Uploading another logo will overwrite the current logo."
+msgstr "<strong>Note:</strong> Caricando un altro logo quello attuale verrà sovrascritto."
+
+#: ../oc-includes/osclass/gui/admin/header.php:61
+#: ../oc-content/themes/sigma/admin/header.php:61
+msgid "Logo image (png,gif,jpg)"
+msgstr "Immagine del Logo (png,gif,jpg)"
+
+#: ../oc-includes/osclass/gui/admin/header.php:67
+#: ../oc-content/themes/sigma/admin/header.php:67
+msgid "Upload"
+msgstr "Carica"
+
+#: ../oc-includes/osclass/gui/admin/header.php:76
+#: ../oc-content/themes/sigma/admin/header.php:76
+#, php-format
+msgid "The images folder <strong>%s</strong> is not writable on your server"
+msgstr "La cartella di immagini <strong>%s</strong> non è scrivibile sul server"
+
+#: ../oc-includes/osclass/gui/admin/header.php:77
+#: ../oc-content/themes/sigma/admin/header.php:77
+msgid "Osclass can't upload the logo image from the administration panel."
+msgstr "Osclass non può caricare l'immagine del logo dal pannello di amministrazione."
+
+#: ../oc-includes/osclass/gui/admin/header.php:78
+#: ../oc-content/themes/sigma/admin/header.php:78
+msgid "Please make the aforementioned image folder writable."
+msgstr "Si prega di fare la già citata cartella di immagine scrivibile."
+
+#: ../oc-includes/osclass/gui/admin/header.php:83
+#: ../oc-content/themes/sigma/admin/header.php:83
+msgid "To make a directory writable under UNIX execute this command from the shell:"
+msgstr "Per effettuare un direttorio scrivibile in UNIX dovete eseguire questo comando dalla shell:"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:34
+#: ../oc-content/themes/sigma/admin/settings.php:34
+msgid "I would like to contribute to the development of Osclass with a donation of"
+msgstr "Vorrei contribuire allo sviluppo di Osclass con una donazione di"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:39
+#: ../oc-content/themes/sigma/admin/settings.php:39
+msgid "Custom"
+msgstr "Personalizzata"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:40
+#: ../oc-content/themes/sigma/admin/settings.php:40
+msgid "Donate"
+msgstr "Dona"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:50
+#: ../oc-content/themes/sigma/admin/settings.php:50
+msgid "Search placeholder"
+msgstr "Ricerca segnaposto"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:54
+#: ../oc-content/themes/sigma/admin/settings.php:54
+msgid "Show lists as:"
+msgstr "Visualizza la lista come:"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:57
+#: ../oc-content/themes/sigma/admin/settings.php:57
+msgid "Gallery"
+msgstr "Galleria"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:58
+#: ../oc-content/themes/sigma/admin/settings.php:58
+msgid "List"
+msgstr "Elenco"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:64
+#: ../oc-content/themes/sigma/admin/settings.php:64
+msgid "Footer link"
+msgstr "Link piè di pagina"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:66
+#: ../oc-content/themes/sigma/admin/settings.php:66
+msgid "I want to help Osclass by linking to <a href=\"https://osclass-classifieds.com/\" target=\"_blank\">osclass</a> from my site with the following text:"
+msgstr "Voglio aiutare Osclass collegandomi a <a href=\"https://osclass-classifieds.com/\" target=\"_blank\">osclass</a> dal mio sito con il seguente testo:"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:67
+#: ../oc-content/themes/sigma/admin/settings.php:67
+msgid "This website is proudly using the <a title=\"Osclass web\" href=\"https://osclass-classifieds.com/\">classifieds scripts</a> software <strong>Osclass</strong>"
+msgstr "Questo sito web utilizza con orgoglio il software <a title=\"Osclass web\" href=\"https://osclass-classifieds.com/\">script di annunci</a> <strong>Osclass</strong>"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:76
+#: ../oc-content/themes/sigma/admin/settings.php:76
+msgid "Right-To-Left (RTL)"
+msgstr "Da destra a sinistra (RTL)"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:80
+#: ../oc-content/themes/sigma/admin/settings.php:80
+msgid "Enable Right-To-Left"
+msgstr "Abilita da destra a sinistra"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:83
+#: ../oc-content/themes/sigma/admin/settings.php:83
+msgid "enable/disable"
+msgstr "abilitare/disabilitare"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:91
+#: ../oc-content/themes/sigma/admin/settings.php:91
+msgid "Location input"
+msgstr "Immissione della posizione"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:95
+#: ../oc-content/themes/sigma/admin/settings.php:95
+msgid "Show location input as:"
+msgstr "Mostra l'input della posizione come:"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:98
+#: ../oc-content/themes/sigma/admin/settings.php:98
+msgid "Dropdown"
+msgstr "Cadere in picchiata"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:99
+#: ../oc-content/themes/sigma/admin/settings.php:99
+msgid "Autocomplete"
+msgstr "Completamento automatico"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:106
+#: ../oc-content/themes/sigma/admin/settings.php:106
+msgid "Ads management"
+msgstr "Gestione degli annunci"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:110
+#: ../oc-content/themes/sigma/admin/settings.php:110
+msgid "In this section you can configure your site to display ads and start generating revenue."
+msgstr "In questa sezione puoi configurare il tuo sito per visualizzare annunci e iniziare a generare entrate."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:110
+#: ../oc-content/themes/sigma/admin/settings.php:110
+msgid "If you are using an online advertising platform, such as Google Adsense, copy and paste here the provided code for ads."
+msgstr "Se utilizzi una piattaforma pubblicitaria online, come Google Adsense, copia e incolla qui il codice fornito per gli annunci."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:116
+#: ../oc-content/themes/sigma/admin/settings.php:116
+msgid "Header 728x90"
+msgstr "Intestazione 728x90"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:120
+#: ../oc-content/themes/sigma/admin/settings.php:120
+msgid "This ad will be shown at the top of your website, next to the site title and above the search results. Note that the size of the ad has to be 728x90 pixels."
+msgstr "Questo annuncio verrà visualizzato nella parte superiore del tuo sito web, accanto al titolo del sito e sopra i risultati di ricerca. Tieni presente che la dimensione dell'annuncio deve essere 728x90 pixel."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:124
+#: ../oc-content/themes/sigma/admin/settings.php:124
+msgid "Homepage 728x90"
+msgstr "Pagina iniziale 728x90"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:128
+#: ../oc-content/themes/sigma/admin/settings.php:128
+msgid "This ad will be shown on the main site of your website. It will appear both at the top and bottom of your site homepage. Note that the size of the ad has to be 728x90 pixels."
+msgstr "Questo annuncio verrà visualizzato sul sito principale del tuo sito web. Apparirà sia nella parte superiore che inferiore della home page del tuo sito. Tieni presente che la dimensione dell'annuncio deve essere 728x90 pixel."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:132
+#: ../oc-content/themes/sigma/admin/settings.php:132
+msgid "Search results 728x90 (top of the page)"
+msgstr "Risultati della ricerca 728x90 (parte superiore della pagina)"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:136
+#: ../oc-content/themes/sigma/admin/settings.php:136
+msgid "This ad will be shown on top of the search results of your site. Note that the size of the ad has to be 728x90 pixels."
+msgstr "Questo annuncio verrà visualizzato in cima ai risultati di ricerca del tuo sito. Tieni presente che la dimensione dell'annuncio deve essere 728x90 pixel."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:140
+#: ../oc-content/themes/sigma/admin/settings.php:140
+msgid "Search results 728x90 (middle of the page)"
+msgstr "Risultati della ricerca 728x90 (centro pagina)"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:144
+#: ../oc-content/themes/sigma/admin/settings.php:144
+msgid "This ad will be shown among the search results of your site. Note that the size of the ad has to be 728x90 pixels."
+msgstr "Questo annuncio verrà visualizzato tra i risultati di ricerca del tuo sito. Tieni presente che la dimensione dell'annuncio deve essere 728x90 pixel."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:148
+#: ../oc-content/themes/sigma/admin/settings.php:148
+msgid "Sidebar 300x250"
+msgstr "Barra laterale 300x250"
+
+#: ../oc-includes/osclass/gui/admin/settings.php:152
+#: ../oc-content/themes/sigma/admin/settings.php:152
+msgid "This ad will be shown at the right sidebar of your website, on the product detail page. Note that the size of the ad has to be 300x350 pixels."
+msgstr "Questo annuncio verrà mostrato nella barra laterale destra del tuo sito web, nella pagina dei dettagli del prodotto. Tieni presente che la dimensione dell'annuncio deve essere 300x350 pixel."
+
+#: ../oc-includes/osclass/gui/admin/settings.php:156
+#: ../oc-content/themes/sigma/admin/settings.php:156
+msgid "Save changes"
+msgstr "Salva Modifiche"
+
+#: ../oc-content/themes/sigma/search.php:79
+#, php-format
+msgid "%d - %d of %d listings"
+msgstr "%d - %d di %d inserzioni"
+
+#: ../oc-content/themes/sigma/subdomain-navigation.php:42
+msgid "Join our community to buy and sell from each other everyday around the world."
+msgstr "Unisciti alla nostra community per acquistare e vendere gli uni dagli altri ogni giorno in tutto il mondo."
+
+#: ../oc-content/themes/sigma/subdomain-navigation.php:43
+msgid "Please select preferred site:"
+msgstr "Per favore seleziona la località desiderata:"
+
+#: ../oc-content/themes/sigma/subdomain-navigation.php:48
+msgid "Copyright"
+msgstr "Copyright"
+
+msgid "Item type"
+msgstr "Annunci"

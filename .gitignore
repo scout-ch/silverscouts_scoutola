@@ -12,6 +12,7 @@
 !/composer.lock
 !/README.md
 !/translations
+!/languages/
 !/.github/
 /translations/base/
 /.backups/

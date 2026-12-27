@@ -39,10 +39,20 @@ RUN cd /var/www/html/oc-content/plugins/oidc && \
 
 COPY .docker/security.ini /usr/local/etc/php/conf.d/security.ini
 
+# Set permissions: ro for everything, rw for oc-content
+RUN find /var/www/html -type f -exec chmod 644 {} \; && \
+    find /var/www/html -type d -exec chmod 555 {} \; && \
+    chmod 755 /var/www/html && \
+    chown -R www-data:www-data /var/www/html/oc-content && \
+    find /var/www/html/oc-content -type d -exec chmod 755 {} \; && \
+    find /var/www/html/oc-content -type f -exec chmod 644 {} \;
+
 HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
     CMD curl -f http://localhost/index.php || exit 1
 
 EXPOSE 80
+
+USER www-data
 
 ENTRYPOINT ["/var/www/html/.docker/entrypoint.sh"]
 CMD ["apache2-foreground"]
