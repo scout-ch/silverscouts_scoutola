@@ -39,10 +39,10 @@ RUN cd /var/www/html/oc-content/plugins/oidc && \
 
 COPY .docker/security.ini /usr/local/etc/php/conf.d/security.ini
 
-# Set permissions: ro for everything, rw for oc-content
 RUN find /var/www/html -type f -exec chmod 644 {} \; && \
     find /var/www/html -type d -exec chmod 555 {} \; && \
     chmod 755 /var/www/html && \
+    chmod 640 /var/www/html/config.php && \
     chown -R www-data:www-data /var/www/html/oc-content && \
     find /var/www/html/oc-content -type d -exec chmod 755 {} \; && \
     find /var/www/html/oc-content -type f -exec chmod 644 {} \;
