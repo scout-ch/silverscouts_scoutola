@@ -41,6 +41,7 @@ COPY .docker/security.ini /usr/local/etc/php/conf.d/security.ini
 
 RUN find /var/www/html -type f -exec chmod 644 {} \; && \
     find /var/www/html -type d -exec chmod 555 {} \; && \
+    chmod 700 /var/www/html/.docker/entrypoint.sh && \
     chmod 755 /var/www/html && \
     touch /var/www/html/config.php && \
     chmod 640 /var/www/html/config.php && \
