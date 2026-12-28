@@ -27,7 +27,7 @@ WORKDIR /var/www/html
 COPY --chown=www-data:www-data .docker/setup_osclass.sh .docker/setup_osclass.sh
 RUN .docker/setup_osclass.sh ${OSCLASS_VERSION} --rm
 
-COPY --chmod=755 .docker/entrypoint.sh .docker/entrypoint.sh
+COPY --chown=www-data:www-data .docker/entrypoint.sh .docker/entrypoint.sh
 COPY --chown=www-data:www-data .docker/config.php .docker/config.php
 COPY --chown=www-data:www-data .htaccess .htaccess
 COPY --chown=www-data:www-data plugins oc-content/plugins
@@ -41,10 +41,8 @@ COPY .docker/security.ini /usr/local/etc/php/conf.d/security.ini
 
 RUN find /var/www/html -type f -exec chmod 644 {} \; && \
     find /var/www/html -type d -exec chmod 555 {} \; && \
-    chmod 700 /var/www/html/.docker/entrypoint.sh && \
+    chmod 500 /var/www/html/.docker/entrypoint.sh && \
     chmod 755 /var/www/html && \
-    touch /var/www/html/config.php && \
-    chmod 640 /var/www/html/config.php && \
     chown -R www-data:www-data /var/www/html/oc-content && \
     find /var/www/html/oc-content -type d -exec chmod 755 {} \; && \
     find /var/www/html/oc-content -type f -exec chmod 644 {} \;
